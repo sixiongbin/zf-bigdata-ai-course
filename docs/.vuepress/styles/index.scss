@@ -1,0 +1,50 @@
+.instructor-card {
+  background: #f8f9fa;
+  border-left: 4px solid #007acc;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.instructor-card h4 {
+  color: #007acc;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.instructor-card p {
+  margin-bottom: 8px;
+}
+
+.instructor-card strong {
+  color: #2c3e50;
+}
+
+/* 首页按钮样式优化 */
+.actions .action-button.secondary {
+  margin: 0 8px;
+}
+
+/* 课程亮点样式 */
+.home .hero + .features + .content h2 {
+  color: #007acc;
+  margin-top: 40px;
+}
+
+.home .hero + .features + .content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.home .hero + .features + .content li {
+  background: #f8f9fa;
+  margin: 10px 0;
+  padding: 15px;
+  border-left: 4px solid #007acc;
+  border-radius: 4px;
+}
+
+.home .hero + .features + .content li strong {
+  color: #007acc;
+}
